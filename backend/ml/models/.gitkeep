@@ -1,0 +1,7 @@
+# This directory stores trained ML model files.
+# Files in this directory are generated at runtime by ml/train.py
+# and are intentionally excluded from version control.
+#
+# Generated files:
+#   xgb_soh_predictor.joblib   — XGBoost SOH trajectory predictor
+#   isolation_forest.joblib    — Isolation Forest anomaly detector
